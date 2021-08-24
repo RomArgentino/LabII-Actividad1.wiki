@@ -12,7 +12,7 @@ Polimorfismo: cada objeto puede interpretar un mismo mensaje de diferentes maner
 
 Abstracción: Cuando decidimos abstraer un objeto, estamos buscando limitar al mismo a que se comporte de la forma que necesitamos cuando lo creamos. 
 
-Herencia: los objetos son capaces de heredar métodos y atributos de otros objetos.
+Herencia: los objetos son capaces de heredar métodos y atributos de otros objetos. De la misma forma que un hijo hereda el color de piel, forma de cuerpo, rostro, etc. de sus padres, los objetos son capaces de heredar ciertos rasgos de sus padres. Esto facilita y agiliza la creación del código.
 
 Encapsulamiento: Los objetos pueden encapsular sus métodos y atributos para que no cualquiera pueda acceder a ellos. Los modificadores de acceso a los mismos son: 
 Privado, los métodos y atributos solamente pueden ser accedidos (vistos) por la misma clase. (Una clase no puede ser privada)
